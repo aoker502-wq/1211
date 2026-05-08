@@ -1,0 +1,8 @@
+streamlit
+pandas
+akshare
+openpyxl
+requests
+lxml
+beautifulsoup4
+html5lib
